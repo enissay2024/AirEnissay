@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Air Enissay</string>
+    <string name="splash_tagline">Touchless Hand &amp; Gesture Control</string>
+
+    <string name="accessibility_service_label">Air Enissay Gesture Control</string>
+    <string name="accessibility_service_description">Allows Air Enissay to perform taps, scrolls, drag-and-drop, and navigation actions from your hand gestures.</string>
+    <string name="notification_channel_name">Air Enissay Tracking</string>
+    <string name="notification_running">Hand gesture control is active</string>
+
+    <string name="cd_back">Back</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_start_control">Start Gesture Control</string>
+    <string name="action_stop_control">Stop Gesture Control</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_change">Change</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_reset_defaults">Reset Defaults</string>
+    <string name="action_add_gesture">Add Gesture</string>
+    <string name="action_add_profile">Add Profile</string>
+    <string name="action_add_shortcut">Add App Shortcut</string>
+    <string name="action_select_app">Select Installed App</string>
+    <string name="action_clear_sequence">Clear Sequence</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title_1">Control Without Touch</string>
+    <string name="onb_desc_1">Move a floating virtual cursor and trigger clicks, scrolls, and shortcuts using natural hand gestures.</string>
+    <string name="onb_title_2">Real-Time Front Camera</string>
+    <string name="onb_desc_2">Powered by CameraX and MediaPipe Hand Landmarker. Only the cursor overlay appears over other apps.</string>
+    <string name="onb_title_3">Accessibility Powered</string>
+    <string name="onb_desc_3">Enable Air Enissay in Android Accessibility Settings to perform real taps, swipes, and system navigation.</string>
+    <string name="onb_title_4">100% Local &amp; Private</string>
+    <string name="onb_desc_4">All camera frames are processed locally on your device. Nothing is recorded, stored, or uploaded.</string>
+
+    <!-- Dashboard & Status -->
+    <string name="dashboard_subtitle">Futuristic Hand Control</string>
+    <string name="dashboard_live_status">Live Status</string>
+    <string name="dashboard_controls_settings">Controls &amp; Settings</string>
+    <string name="dashboard_perm_hint">Tap to grant Camera, Overlay, and Accessibility permissions</string>
+
+    <string name="status_service_stopped">Service stopped</string>
+    <string name="status_starting">Starting camera…</string>
+    <string name="status_camera_ready">Camera ready</string>
+    <string name="status_waiting_for_hand">Waiting for hand</string>
+    <string name="status_hand_detected">Hand detected</string>
+    <string name="status_gesture_active">Gesture control active</string>
+    <string name="status_paused">Control paused</string>
+    <string name="status_permission_required">Permission required</string>
+    <string name="status_error">Tracking error</string>
+
+    <string name="label_camera_status">Camera</string>
+    <string name="label_hand_status">Hand Tracking</string>
+    <string name="label_cursor_status">Cursor</string>
+    <string name="label_selected_hand">Selected Hand</string>
+    <string name="label_active_profile">Active Profile</string>
+    <string name="label_last_gesture">Last Gesture</string>
+
+    <string name="state_active">Active</string>
+    <string name="state_off">Off</string>
+    <string name="state_visible">Visible</string>
+    <string name="state_hidden">Hidden</string>
+    <string name="hand_right">Right Hand</string>
+    <string name="hand_left">Left Hand</string>
+
+    <!-- Screen Titles -->
+    <string name="screen_gesture_manager">Gesture Manager</string>
+    <string name="screen_gesture_editor">Gesture Editor</string>
+    <string name="screen_cursor_settings">Cursor Settings</string>
+    <string name="screen_calibration">Calibration</string>
+    <string name="screen_camera_settings">Camera Settings</string>
+    <string name="screen_gesture_profiles">Gesture Profiles</string>
+    <string name="screen_app_shortcuts">Application Shortcuts</string>
+    <string name="screen_language_settings">Language Settings</string>
+    <string name="screen_permissions_center">Permissions Center</string>
+    <string name="screen_help">Help &amp; Guide</string>
+    <string name="screen_about">About Air Enissay</string>
+
+    <!-- Gesture Manager & Editor -->
+    <string name="gesture_test_title">Live Gesture Tester</string>
+    <string name="gesture_test_inactive_hint">Start Gesture Control from the Dashboard to test gestures live.</string>
+    <string name="gesture_conflicts_detected">%1$d gesture conflict(s) detected</string>
+    <string name="field_gesture_name_en">Gesture Name (English)</string>
+    <string name="field_gesture_name_ar">Gesture Name (Arabic)</string>
+    <string name="field_trigger_type">Trigger Type</string>
+    <string name="field_finger_combination">Finger Combination</string>
+    <string name="field_movement_direction">Movement Direction</string>
+    <string name="field_sequence_steps">Gesture Sequence Steps</string>
+    <string name="field_activation_duration">Activation Duration</string>
+    <string name="field_sensitivity">Sensitivity</string>
+    <string name="field_android_action">Android Action</string>
+    <string name="field_target_app">Target Application</string>
+    <string name="field_profile_name_en">Profile Name (English)</string>
+    <string name="field_profile_name_ar">Profile Name (Arabic)</string>
+
+    <!-- Cursor & Calibration -->
+    <string name="cursor_preview">Cursor Preview</string>
+    <string name="cursor_shape">Cursor Shape</string>
+    <string name="cursor_color">Cursor Color</string>
+    <string name="cursor_size">Cursor Size</string>
+    <string name="cursor_opacity">Cursor Opacity</string>
+    <string name="cursor_speed">Cursor Speed</string>
+    <string name="cursor_smoothing">Movement Smoothing</string>
+    <string name="cursor_click_animation">Click Ripple Animation</string>
+
+    <string name="calibration_zone_preview">Active Tracking Zone</string>
+    <string name="cal_min_x">Left Boundary (Min X)</string>
+    <string name="cal_max_x">Right Boundary (Max X)</string>
+    <string name="cal_min_y">Top Boundary (Min Y)</string>
+    <string name="cal_max_y">Bottom Boundary (Max Y)</string>
+    <string name="cal_dead_zone">Jitter Dead Zone</string>
+    <string name="cal_mirror_horizontal">Mirror Horizontal (Front Camera)</string>
+
+    <!-- Camera -->
+    <string name="cam_resolution_preset">Analysis Resolution</string>
+    <string name="cam_target_fps">Target Frame Rate</string>
+    <string name="cam_detection_confidence">Detection Confidence</string>
+    <string name="cam_auto_pause">Pause When Hand Disappears</string>
+    <string name="cam_privacy_note">Camera frames are processed locally in real time. No camera preview is shown over other apps, and no video is recorded or uploaded.</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcuts_empty_hint">No app shortcuts saved yet. Tap + to add an installed app shortcut.</string>
+
+    <!-- Permissions -->
+    <string name="perm_granted">Granted</string>
+    <string name="perm_required">Required</string>
+    <string name="perm_camera_title">Camera Permission</string>
+    <string name="perm_camera_desc">Required to track your hand using the front camera.</string>
+    <string name="perm_overlay_title">Display Over Other Apps</string>
+    <string name="perm_overlay_desc">Required to render the floating virtual cursor across apps.</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Required to perform clicks, scrolls, drag-and-drop, and navigation. Must be enabled manually in Android Settings.</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_desc">Required on Android 13+ to display the active foreground tracking notification.</string>
+
+    <!-- Help & About -->
+    <string name="help_getting_started_title">Getting Started</string>
+    <string name="help_getting_started_body">1. Open Permissions Center and grant Camera, Overlay, and Accessibility.\n2. Return to Dashboard and tap Start Gesture Control.\n3. Hold your hand 30–60 cm in front of the front camera.</string>
+    <string name="help_default_gestures_title">Default Gestures</string>
+    <string name="help_default_gestures_body">• Thumb + Index Pinch: Left Click\n• Thumb + Middle Pinch: Right Click\n• Double Pinch: Double Click\n• Pinch &amp; Hold: Drag &amp; Drop\n• Open Palm: Home\n• Closed Fist: Pause / Resume\n• Hand Up/Down/Left/Right: Scroll\n• Thumb Up: Back</string>
+    <string name="help_privacy_title">Privacy &amp; Safety</string>
+    <string name="help_privacy_body">Air Enissay works offline with zero accounts or cloud servers. Android camera privacy indicators remain visible whenever tracking is active.</string>
+    <string name="about_description">Air Enissay is a native Android touchless control application built with Kotlin, Jetpack Compose, CameraX, MediaPipe Hand Landmarker, AccessibilityService, Room, and DataStore.</string>
+</resources>

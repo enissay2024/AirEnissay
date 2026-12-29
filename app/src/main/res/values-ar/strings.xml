@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Air Enissay</string>
+    <string name="splash_tagline">التحكم بالهاتف عبر حركة اليد والإيماءات</string>
+
+    <string name="accessibility_service_label">تحكم Air Enissay بالإيماءات</string>
+    <string name="accessibility_service_description">يتيح لتطبيق Air Enissay تنفيذ النقرات والتمرير والسحب والإفلات والتنقل عبر إيماءات يدك.</string>
+    <string name="notification_channel_name">تتبع Air Enissay</string>
+    <string name="notification_running">التحكم بإيماءات اليد نشط الآن</string>
+
+    <string name="cd_back">رجوع</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_next">التالي</string>
+    <string name="action_get_started">ابدأ الآن</string>
+    <string name="action_start_control">بدء التحكم بالإيماءات</string>
+    <string name="action_stop_control">إيقاف التحكم بالإيماءات</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_change">تغيير</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_duplicate">تكرار</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_grant">منح الإذن</string>
+    <string name="action_reset_defaults">استعادة الافتراضي</string>
+    <string name="action_add_gesture">إضافة إيماءة</string>
+    <string name="action_add_profile">إضافة ملف</string>
+    <string name="action_add_shortcut">إضافة اختصار تطبيق</string>
+    <string name="action_select_app">اختر تطبيقاً مثبتاً</string>
+    <string name="action_clear_sequence">مسح التسلسل</string>
+
+    <!-- Onboarding -->
+    <string name="onb_title_1">تحكم بدون لمس</string>
+    <string name="onb_desc_1">حرّك مؤشراً افتراضياً عائماً ونفّذ النقرات والتمرير والاختصارات باستخدام إيماءات اليد الطبيعية.</string>
+    <string name="onb_title_2">تتبع فوري بالكاميرا الأمامية</string>
+    <string name="onb_desc_2">مدعوم بـ CameraX و MediaPipe Hand Landmarker. يظهر المؤشر فقط فوق التطبيقات الأخرى.</string>
+    <string name="onb_title_3">مدعوم بخدمة إمكانية الوصول</string>
+    <string name="onb_desc_3">فعّل Air Enissay في إعدادات إمكانية الوصول لتنفيذ النقرات والتمرير والتنقل الحقيقي.</string>
+    <string name="onb_title_4">خصوصية محلية 100%</string>
+    <string name="onb_desc_4">تتم معالجة جميع إطارات الكاميرا محلياً على جهازك. لا يتم تسجيل أو رفع أي فيديو.</string>
+
+    <!-- Dashboard & Status -->
+    <string name="dashboard_subtitle">تحكم مستقبلي باليد</string>
+    <string name="dashboard_live_status">الحالة المباشرة</string>
+    <string name="dashboard_controls_settings">التحكم والإعدادات</string>
+    <string name="dashboard_perm_hint">اضغط لمنح أذونات الكاميرا والظهور فوق التطبيقات وإمكانية الوصول</string>
+
+    <string name="status_service_stopped">الخدمة متوقفة</string>
+    <string name="status_starting">جاري تشغيل الكاميرا…</string>
+    <string name="status_camera_ready">الكاميرا جاهزة</string>
+    <string name="status_waiting_for_hand">في انتظار اليد</string>
+    <string name="status_hand_detected">تم اكتشاف اليد</string>
+    <string name="status_gesture_active">التحكم بالإيماءات نشط</string>
+    <string name="status_paused">التحكم متوقف مؤقتاً</string>
+    <string name="status_permission_required">الإذن مطلوب</string>
+    <string name="status_error">خطأ في التتبع</string>
+
+    <string name="label_camera_status">الكاميرا</string>
+    <string name="label_hand_status">تتبع اليد</string>
+    <string name="label_cursor_status">المؤشر</string>
+    <string name="label_selected_hand">اليد المختارة</string>
+    <string name="label_active_profile">الملف النشط</string>
+    <string name="label_last_gesture">آخر إيماءة</string>
+
+    <string name="state_active">نشط</string>
+    <string name="state_off">متوقف</string>
+    <string name="state_visible">ظاهر</string>
+    <string name="state_hidden">مخفي</string>
+    <string name="hand_right">اليد اليمنى</string>
+    <string name="hand_left">اليد اليسرى</string>
+
+    <!-- Screen Titles -->
+    <string name="screen_gesture_manager">إدارة الإيماءات</string>
+    <string name="screen_gesture_editor">محرر الإيماءات</string>
+    <string name="screen_cursor_settings">إعدادات المؤشر</string>
+    <string name="screen_calibration">المعايرة</string>
+    <string name="screen_camera_settings">إعدادات الكاميرا</string>
+    <string name="screen_gesture_profiles">ملفات الإيماءات</string>
+    <string name="screen_app_shortcuts">اختصارات التطبيقات</string>
+    <string name="screen_language_settings">إعدادات اللغة</string>
+    <string name="screen_permissions_center">مركز الأذونات</string>
+    <string name="screen_help">المساعدة والدليل</string>
+    <string name="screen_about">حول Air Enissay</string>
+
+    <!-- Gesture Manager & Editor -->
+    <string name="gesture_test_title">اختبار الإيماءات المباشر</string>
+    <string name="gesture_test_inactive_hint">ابدأ التحكم بالإيماءات من لوحة التحكم لاختبار الإيماءات مباشرة.</string>
+    <string name="gesture_conflicts_detected">تم اكتشاف %1$d تعارض(ات) في الإيماءات</string>
+    <string name="field_gesture_name_en">اسم الإيماءة (بالإنجليزية)</string>
+    <string name="field_gesture_name_ar">اسم الإيماءة (بالعربية)</string>
+    <string name="field_trigger_type">نوع المحفز</string>
+    <string name="field_finger_combination">تركيبة الأصابع</string>
+    <string name="field_movement_direction">اتجاه الحركة</string>
+    <string name="field_sequence_steps">خطوات تسلسل الإيماءات</string>
+    <string name="field_activation_duration">مدة التفعيل</string>
+    <string name="field_sensitivity">الحساسية</string>
+    <string name="field_android_action">إجراء أندرويد</string>
+    <string name="field_target_app">التطبيق المستهدف</string>
+    <string name="field_profile_name_en">اسم الملف (بالإنجليزية)</string>
+    <string name="field_profile_name_ar">اسم الملف (بالعربية)</string>
+
+    <!-- Cursor & Calibration -->
+    <string name="cursor_preview">معاينة المؤشر</string>
+    <string name="cursor_shape">شكل المؤشر</string>
+    <string name="cursor_color">لون المؤشر</string>
+    <string name="cursor_size">حجم المؤشر</string>
+    <string name="cursor_opacity">شفافية المؤشر</string>
+    <string name="cursor_speed">سرعة المؤشر</string>
+    <string name="cursor_smoothing">تنعيم الحركة</string>
+    <string name="cursor_click_animation">حركة النقر</string>
+
+    <string name="calibration_zone_preview">منطقة التتبع النشطة</string>
+    <string name="cal_min_x">الحد الأيسر (Min X)</string>
+    <string name="cal_max_x">الحد الأيمن (Max X)</string>
+    <string name="cal_min_y">الحد العلوي (Min Y)</string>
+    <string name="cal_max_y">الحد السفلي (Max Y)</string>
+    <string name="cal_dead_zone">منطقة الثبات (Dead Zone)</string>
+    <string name="cal_mirror_horizontal">عكس أفقي (الكاميرا الأمامية)</string>
+
+    <!-- Camera -->
+    <string name="cam_resolution_preset">دقة التحليل</string>
+    <string name="cam_target_fps">معدل الإطارات المستهدف</string>
+    <string name="cam_detection_confidence">ثقة الاكتشاف</string>
+    <string name="cam_auto_pause">إيقاف مؤقت عند اختفاء اليد</string>
+    <string name="cam_privacy_note">تتم معالجة إطارات الكاميرا محلياً في الوقت الفعلي. لا يتم عرض معاينة الكاميرا فوق التطبيقات الأخرى، ولا يتم تسجيل أو رفع أي فيديو.</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcuts_empty_hint">لا توجد اختصارات محفوظة بعد. اضغط + لإضافة اختصار تطبيق.</string>
+
+    <!-- Permissions -->
+    <string name="perm_granted">ممنوح</string>
+    <string name="perm_required">مطلوب</string>
+    <string name="perm_camera_title">إذن الكاميرا</string>
+    <string name="perm_camera_desc">مطلوب لتتبع يدك باستخدام الكاميرا الأمامية.</string>
+    <string name="perm_overlay_title">الظهور فوق التطبيقات الأخرى</string>
+    <string name="perm_overlay_desc">مطلوب لعرض المؤشر الافتراضي العائم فوق التطبيقات.</string>
+    <string name="perm_accessibility_title">خدمة إمكانية الوصول</string>
+    <string name="perm_accessibility_desc">مطلوبة لتنفيذ النقرات والتمرير والسحب والتنقل. يجب تفعيلها يدوياً من إعدادات أندرويد.</string>
+    <string name="perm_notifications_title">الإشعارات</string>
+    <string name="perm_notifications_desc">مطلوبة في أندرويد 13+ لعرض إشعار التتبع النشط في الخلفية.</string>
+
+    <!-- Help & About -->
+    <string name="help_getting_started_title">البدء السريع</string>
+    <string name="help_getting_started_body">1. افتح مركز الأذونات وامنح أذونات الكاميرا والظهور وإمكانية الوصول.\n2. عد إلى لوحة التحكم واضغط بدء التحكم بالإيماءات.\n3. ضع يدك على بعد 30-60 سم أمام الكاميرا الأمامية.</string>
+    <string name="help_default_gestures_title">الإيماءات الافتراضية</string>
+    <string name="help_default_gestures_body">• قرصة الإبهام والسبابة: نقر أيسر\n• قرصة الإبهام والوسطى: نقر أيمن\n• قرصتان سريعتان: نقر مزدوج\n• قرص مع التثبيت: سحب وإفلات\n• كف مفتوح: الرئيسية\n• قبضة مغلقة: إيقاف مؤقت / استئناف\n• حركة اليد: تمرير\n• رفع الإبهام: رجوع</string>
+    <string name="help_privacy_title">الخصوصية والأمان</string>
+    <string name="help_privacy_body">يعمل Air Enissay بدون إنترنت وبدون حسابات أو خوادم سحابية. تبقى مؤشرات خصوصية الكاميرا في أندرويد ظاهرة أثناء التتبع.</string>
+    <string name="about_description">Air Enissay هو تطبيق أندرويد أصلي للتحكم بدون لمس مبني بـ Kotlin و Jetpack Compose و CameraX و MediaPipe Hand Landmarker و AccessibilityService و Room و DataStore.</string>
+</resources>
